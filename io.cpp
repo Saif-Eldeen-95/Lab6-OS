@@ -1,8 +1,6 @@
 #include "structs.h"
-#include <iostream>
-#include <stdio.h>
 #include <sstream>
-#include <string>
+
 
 // Removes a trailing '\r' (in case the input file has Windows line endings)
 static void stripCR(std::string &s) {

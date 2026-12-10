@@ -1,7 +1,9 @@
 #pragma once
+#include <iostream>
+#include <stdio.h>
 #include <string>
 #include <vector>
-
+#include <string>
 using namespace std;
 
 struct Process {
